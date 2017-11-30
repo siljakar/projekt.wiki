@@ -1,0 +1,1 @@
+Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi. Näiteks leht Toidumenüü. Lehele navigeerides on seal alamenüü küljel Päevapakkumised, Joogikaart, Desserdid jne). Nendel lehtedel liikudes küljemenüü säilib. 
