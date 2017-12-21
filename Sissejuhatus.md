@@ -1,4 +1,4 @@
-Tegemist veemajanduse valdkonnas projekteerimisteenuseid pakkuva väikeettevõtte (nn ühemehe OÜ) veebilehega.
+Tegemist on veemajanduse valdkonnas projekteerimisteenuseid pakkuva väikeettevõtte (nn ühemehe OÜ) veebilehega.
 
  
 Soovid: tagasihoidlik, funktsioonide osas pigem vähem kui rohkem (blogi ei soovi). Värvivalik neutraalne. 
