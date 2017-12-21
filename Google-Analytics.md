@@ -1,1 +1,1 @@
-Saidile on lisatud Google Analytics või alternatiiv.
+Saidile on lisatud Google Analytics.
