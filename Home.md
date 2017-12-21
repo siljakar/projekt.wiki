@@ -1,6 +1,13 @@
 # Sisukord
 [Sissejuhatus](https://github.com/siljakar/projekt/wiki/Sissejuhatus)
 
+Tegemist on veemajanduse valdkonnas projekteerimisteenuseid pakkuva väikeettevõtte (nn ühemehe OÜ) veebilehega.
+
+Soovid: tagasihoidlik, funktsioonide osas pigem vähem kui rohkem (blogi ei soovi). Värvivalik neutraalne.
+
+Kujundusmalliks Business Elite.
+
+Õppeaine raames valminud leht on ainult demoversioon - ei oska öelda, kas realiseerub.
 1. [HTPPS](https://github.com/siljakar/projekt/wiki/01.-HTPPS)
 2. [Näidissisu](https://github.com/siljakar/projekt/wiki/02.-N%C3%A4idissisu)
 3. [Post Type](https://github.com/siljakar/projekt/wiki/03.-Post-Type)
