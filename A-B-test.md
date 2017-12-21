@@ -1,1 +1,1 @@
-Vaata siia
+Vaata [siia](https://github.com/siljakar/projekt/wiki/Galerii-ja-16.-AB-testimine).
