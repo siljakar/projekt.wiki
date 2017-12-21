@@ -1,1 +1,1 @@
-Lisalehele Konsultatsioon on paigaldatud hinnangu andmise ning kommentaaride lisamise funktsioon. Star rating  on tehtud ja paigaldatud Form Maker abil. Kommenteerimisväli lisatud Disqus rakendusega. Lisaleht on leitav [SIIT.](https://silja.me/konsultatsioon/323/)
+Lisalehele _Konsultatsioon_ on paigaldatud hinnangu andmise ning kommentaaride lisamise funktsioon. Star rating  on tehtud ja paigaldatud Form Maker abil. Kommenteerimisväli lisatud Disqus rakendusega. Lisaleht on leitav [SIIT.](https://silja.me/konsultatsioon/323/)
