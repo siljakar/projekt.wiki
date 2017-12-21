@@ -1,1 +1,1 @@
-Saidil saab lisada kommentaare 
+Lisalehele Konsultatsioon on paigaldatud hinnangu andmise ning kommentaaride lisamise funktsioon. Star rating vorm on tehtud ja paigaldatud Form Maker abil. Kommenteerimisväli lisatud Disqus rakendusega. Lisaleht on leitav [SIIT.](https://silja.me/konsultatsioon/323/)
