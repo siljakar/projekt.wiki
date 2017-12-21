@@ -1,1 +1,1 @@
-Faciconid
+Favicon on pixabay pildipangast pärinevalt pildilt väljalõigatud element. Saadud foto lisatud adminpaneelilt liikudes: Appearance - Customize - General – Site Identity - Site Icon.
