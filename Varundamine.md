@@ -1,1 +1,1 @@
-Varundamine
+Varundamine on lahendatud lisateegiga UpdraftPlus. Varundatakse Dropboxi. 
