@@ -12,7 +12,7 @@
 9. [Not Found 404](https://github.com/siljakar/projekt/wiki/09.-Not-Found-404)
 10. [Otsing](https://github.com/siljakar/projekt/wiki/10.-Otsing)
 11. [RSS](https://github.com/siljakar/projekt/wiki/11.-RSS)
-12. [Sitemap](https://github.com/siljakar/projekt/wiki/Sitemap)
+12. [Sitemap](https://github.com/siljakar/projekt/wiki/12.-Sitemap)
 13. [Kujundus mobiilsel seadmel](https://github.com/siljakar/projekt/wiki/Kujundus-mobiilsel-seadmel)
 14. [Varundamine](https://github.com/siljakar/projekt/wiki/Varundamine)
 15. [Favicon](https://github.com/siljakar/projekt/wiki/Favicon)
