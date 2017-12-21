@@ -5,4 +5,4 @@ Soovid: tagasihoidlik, funktsioonide osas pigem vähem kui rohkem (blogi ei soov
 
 Kujundusmalliks [Business Elite.](http://themedemo.web-dorado.com/theme-businesselite/)
 
-Õppeine raames valminud leht on ainult demoversioon, ei oska öelda, kas realiseerub.
+Õppeine raames valminud leht on ainult demoversioon - ei oska öelda, kas realiseerub.
