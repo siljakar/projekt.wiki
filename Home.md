@@ -11,7 +11,7 @@
 8. [Galerii ja A/B testimine](https://github.com/siljakar/projekt/wiki/08.-Galerii-ja-16.-AB-testimine)
 9. [Not Found 404](https://github.com/siljakar/projekt/wiki/09.-Not-Found-404)
 10. [Otsing](https://github.com/siljakar/projekt/wiki/10.-Otsing)
-11. [RSS](https://github.com/siljakar/projekt/wiki/RSS)
+11. [RSS](https://github.com/siljakar/projekt/wiki/11.-RSS)
 12. [Sitemap](https://github.com/siljakar/projekt/wiki/Sitemap)
 13. [Kujundus mobiilsel seadmel](https://github.com/siljakar/projekt/wiki/Kujundus-mobiilsel-seadmel)
 14. [Varundamine](https://github.com/siljakar/projekt/wiki/Varundamine)
