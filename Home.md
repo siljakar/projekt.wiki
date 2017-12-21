@@ -1,4 +1,4 @@
-# Sisukord
+# VP veebileht
 [Sissejuhatus](https://github.com/siljakar/projekt/wiki/Sissejuhatus)
 
 Tegemist on veemajanduse valdkonnas projekteerimisteenuseid pakkuva väikeettevõtte (nn ühemehe OÜ) veebilehega.
