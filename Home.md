@@ -18,4 +18,4 @@
 15. [Favicon](https://github.com/siljakar/projekt/wiki/15.-Favicon)
 16. [A/B Testimine ](https://github.com/siljakar/projekt/wiki/16.-A-B-test)
 17. [Sotsiaalvõrgustiku voog](https://github.com/siljakar/projekt/wiki/17.-Sotsiaalv%C3%B5rgustiku-voog)
-18. [Installeerimise juhis ](https://github.com/siljakar/projekt/wiki/Installeerimise-juhis)
+18. [Installeerimise juhis ](https://github.com/siljakar/projekt/wiki/18.-Installeerimise-juhis)
