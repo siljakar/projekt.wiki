@@ -6,3 +6,5 @@ Soovid: tagasihoidlik, funktsioonide osas pigem vähem kui rohkem (blogi ei soov
 Kujundusmalliks [Business Elite.](http://themedemo.web-dorado.com/theme-businesselite/)
 
 Õppeaine raames valminud leht on ainult demoversioon - ei oska öelda, kas realiseerub.
+
+Vaabileht asub aadressil [https://silja.me/](https://silja.me/)
