@@ -7,7 +7,7 @@
 4. [Kommentaarid](https://github.com/siljakar/projekt/wiki/04.-Kommentaarid)
 5. [Kontaktivorm](https://github.com/siljakar/projekt/wiki/05.-Kontaktivorm)
 6. [Google Analytics](https://github.com/siljakar/projekt/wiki/06.-Google-Analytics)
-7. [Küljemenüü](https://github.com/siljakar/projekt/wiki/K%C3%BCljemen%C3%BC%C3%BC)
+7. [Küljemenüü](https://github.com/siljakar/projekt/wiki/07.-K%C3%BCljemen%C3%BC%C3%BC)
 8. [Galerii ja A/B testimine](https://github.com/siljakar/projekt/wiki/Galerii-ja-16.-AB-testimine)
 9. [Not Found 404](https://github.com/siljakar/projekt/wiki/Not-Found-404)
 10. [Otsing](https://github.com/siljakar/projekt/wiki/Otsing)
