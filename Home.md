@@ -5,6 +5,8 @@ Tegemist on veemajanduse valdkonnas projekteerimisteenuseid pakkuva väikeettev�
 
 Soovid: tagasihoidlik, funktsioonide osas pigem vähem kui rohkem (blogi ei soovi). Värvivalik neutraalne.
 
+Veebileht asub aadressil [https://silja.me/](https://silja.me/).
+
 Kujundusmalliks Business Elite.
 
 Õppeaine raames valminud leht on ainult demoversioon - ei oska öelda, kas realiseerub.
