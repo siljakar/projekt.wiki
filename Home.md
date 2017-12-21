@@ -16,6 +16,6 @@
 13. [Kujundus mobiilsel seadmel](https://github.com/siljakar/projekt/wiki/Kujundus-mobiilsel-seadmel)
 14. [Varundamine](https://github.com/siljakar/projekt/wiki/Varundamine)
 15. [Favicon](https://github.com/siljakar/projekt/wiki/Favicon)
-16. [A B Testimine ](https://github.com/siljakar/projekt/wiki/A-B-test)
+16. [A/B Testimine ](https://github.com/siljakar/projekt/wiki/A-B-test)
 17. [Sotsiaalvõrgustiku voog](https://github.com/siljakar/projekt/wiki/Sotsiaalv%C3%B5rgustiku-voog)
 18. [Installeerimise juhis ](https://github.com/siljakar/projekt/wiki/Installeerimise-juhis)
