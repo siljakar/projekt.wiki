@@ -1,1 +1,1 @@
-RSS viide
+RSS-ikoon on lehe jaluses ning on suunatud lehe enda voole aadressil silja.me/feed (mingit infot see ei edasta). 
