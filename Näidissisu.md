@@ -1,4 +1,4 @@
-Saidil on näidissisu piisavas mahus. Algmallist on mitmed ebavajalikud komponendid eemaldatud. Sisu vastab teemale Lorem, Hipster, Pirate jms ei kasutata.
+Saidil on näidissisu piisavas mahus. Algmallist on mitmed potentsiaalse tellija arvates ebavajalikud komponendid eemaldatud. Sisu vastab teemale. Lorem Ipsumit jms ei kasutata.
 
 Mõni näide sisu kohta:
 
