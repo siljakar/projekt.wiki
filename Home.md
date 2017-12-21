@@ -1,7 +1,7 @@
 # Sisukord
 [Sissejuhatus](https://github.com/siljakar/projekt/wiki/Sissejuhatus)
 
-1. [HTPPS](https://github.com/siljakar/projekt/wiki/HTPPS)
+1. [HTPPS](https://github.com/siljakar/projekt/wiki/01.-HTPPS)
 2. [Näidissisu](https://github.com/siljakar/projekt/wiki/N%C3%A4idissisu)
 3. [Post Type](https://github.com/siljakar/projekt/wiki/Post-Type)
 4. [Kommentaarid](https://github.com/siljakar/projekt/wiki/Kommentaarid)
