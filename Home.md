@@ -9,7 +9,7 @@
 6. [Google Analytics](https://github.com/siljakar/projekt/wiki/06.-Google-Analytics)
 7. [Küljemenüü](https://github.com/siljakar/projekt/wiki/07.-K%C3%BCljemen%C3%BC%C3%BC)
 8. [Galerii ja A/B testimine](https://github.com/siljakar/projekt/wiki/08.-Galerii-ja-16.-AB-testimine)
-9. [Not Found 404](https://github.com/siljakar/projekt/wiki/Not-Found-404)
+9. [Not Found 404](https://github.com/siljakar/projekt/wiki/09.-Not-Found-404)
 10. [Otsing](https://github.com/siljakar/projekt/wiki/Otsing)
 11. [RSS](https://github.com/siljakar/projekt/wiki/RSS)
 12. [Sitemap](https://github.com/siljakar/projekt/wiki/Sitemap)
