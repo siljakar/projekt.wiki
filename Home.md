@@ -14,7 +14,7 @@
 11. [RSS](https://github.com/siljakar/projekt/wiki/11.-RSS)
 12. [Sitemap](https://github.com/siljakar/projekt/wiki/12.-Sitemap)
 13. [Kujundus mobiilsel seadmel](https://github.com/siljakar/projekt/wiki/13.-Kujundus-mobiilsel-seadmel)
-14. [Varundamine](https://github.com/siljakar/projekt/wiki/Varundamine)
+14. [Varundamine](https://github.com/siljakar/projekt/wiki/14.-Varundamine)
 15. [Favicon](https://github.com/siljakar/projekt/wiki/Favicon)
 16. [A/B Testimine ](https://github.com/siljakar/projekt/wiki/A-B-test)
 17. [Sotsiaalvõrgustiku voog](https://github.com/siljakar/projekt/wiki/Sotsiaalv%C3%B5rgustiku-voog)
