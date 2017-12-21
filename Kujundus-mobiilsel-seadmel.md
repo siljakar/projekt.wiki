@@ -1,1 +1,1 @@
-Kujundus 
+Mobiilikohanduvus on üldjoontes korras. Mall aitab sellele kaasa. Ka kontaktivormid, galeriid, lisatud küljemenüüd kohanduvad mobiilivaatega.
