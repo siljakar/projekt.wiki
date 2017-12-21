@@ -4,7 +4,7 @@
 1. [HTPPS](https://github.com/siljakar/projekt/wiki/01.-HTPPS)
 2. [Näidissisu](https://github.com/siljakar/projekt/wiki/02.-N%C3%A4idissisu)
 3. [Post Type](https://github.com/siljakar/projekt/wiki/03.-Post-Type)
-4. [Kommentaarid](https://github.com/siljakar/projekt/wiki/Kommentaarid)
+4. [Kommentaarid](https://github.com/siljakar/projekt/wiki/04.-Kommentaarid)
 5. [Kontaktivorm](https://github.com/siljakar/projekt/wiki/Kontaktivorm)
 6. [Google Analytics](https://github.com/siljakar/projekt/wiki/Google-Analytics)
 7. [Küljemenüü](https://github.com/siljakar/projekt/wiki/K%C3%BCljemen%C3%BC%C3%BC)
