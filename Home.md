@@ -5,10 +5,9 @@ Tegemist on veemajanduse valdkonnas projekteerimisteenuseid pakkuva väikeettev�
 
 Soovid: tagasihoidlik, funktsioonide osas pigem vähem kui rohkem (blogi ei soovi). Värvivalik neutraalne.
 
-Kujundusmalliks Business Elite.
-
-Õppeaine raames valminud leht on ainult demoversioon - ei oska öelda, kas realiseerub.
-
+Sisuhaldussüsteemiks on WordPress. Kujundusmall - [Business Elite](https://wordpress.org/themes/business-elite/).
+Kasutatud pildid pärinevad Pixabay või Pexels pildipangast.
+Hetkel ei ole tegemist reaalse lehega.
 
 Veebileht asub aadressil [https://silja.me/](https://silja.me/).
 
