@@ -3,8 +3,6 @@ Tegemist on veemajanduse valdkonnas projekteerimisteenuseid pakkuva väikeettev�
  
 Soovid: tagasihoidlik, funktsioonide osas pigem vähem kui rohkem (blogi ei soovi). Värvivalik neutraalne. 
 
-Kujundusmalliks [Business Elite.](http://themedemo.web-dorado.com/theme-businesselite/)
-
-Õppeaine raames valminud leht on ainult demoversioon - ei oska öelda, kas realiseerub (kui, siis kindlasti mitte nii paljude lisadega).
+Sisuhaldussüsteemiks on WordPress. Kujundusmall - [Business Elite.](https://wordpress.org/themes/business-elite/) Kasutatud pildid pärinevad Pixabay või Pexels pildipangast. Ühel juhul on kasutatud Google Maps tänavavaadet. Hetkel ei ole tegemist reaalse lehega.
 
 Veebileht asub aadressil [https://silja.me/](https://silja.me/)
